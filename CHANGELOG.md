@@ -1,3 +1,5 @@
+## [4.0.72](https://github.com/jaconi-io/morp/compare/v4.0.71...v4.0.72) (2026-12-07)
+
 ## [4.0.71](https://github.com/jaconi-io/morp/compare/v4.0.70...v4.0.71) (2026-12-07)
 
 ## [4.0.70](https://github.com/jaconi-io/morp/compare/v4.0.69...v4.0.70) (2026-11-30)
