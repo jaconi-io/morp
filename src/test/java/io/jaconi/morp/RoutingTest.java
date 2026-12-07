@@ -69,6 +69,6 @@ class RoutingTest {
                 .uri("/routed-with-tenant/tenant1")
                 .exchange()
                 .expectStatus().is3xxRedirection()
-                .expectHeader().location("http://localhost:%s/oauth2/authorization/tenant1".formatted(port));
+                .expectHeader().location("/oauth2/authorization/tenant1");
     }
 }

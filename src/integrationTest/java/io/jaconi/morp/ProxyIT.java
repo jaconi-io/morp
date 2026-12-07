@@ -47,7 +47,7 @@ public class ProxyIT extends TestBase {
                 .header("host", "morp:8080")
                 .exchange()
                 .expectStatus().is3xxRedirection()
-                .expectHeader().location("http://morp:8080/oauth2/authorization/tenant1")
+                .expectHeader().location("/oauth2/authorization/tenant1")
                 .expectCookie().exists(SESSION_COOKIE)
                 .expectBody().returnResult();
 
