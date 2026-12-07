@@ -14,7 +14,7 @@ plugins {
 }
 
 group = "io.jaconi"
-version = "4.0.72"
+version = "4.0.73"
 
 repositories {
     mavenCentral()
